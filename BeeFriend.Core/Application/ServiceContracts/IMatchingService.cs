@@ -4,7 +4,7 @@ using System.Text;
 
 namespace BeeFriend.Core.Application.ServiceContracts
 {
-    internal interface IMatchingService
+    public interface IMatchingService
     {
     }
 }
